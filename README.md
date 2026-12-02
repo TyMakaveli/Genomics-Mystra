@@ -10,14 +10,14 @@ or cerebellar hemisphere (eQTL26549, N = 276)?
 
 ## Files
 
-* `coloc\\\\\\\_gba1\\\\\\\_pd.R`: the analysis (R, `coloc` and `data.table` packages).
+* `coloc\_gba1\_pd.R`: the analysis (R, `coloc` and `data.table` packages).
 * The three Mystra Conditional Analysis downloads, in this folder: `63064-conditioning-rounds-results.tsv`, `20017762800026555-conditioning-rounds-results.tsv`, `20017762800026549-conditioning-rounds-results.tsv`.
-* `coloc\\\\\\\_results.tsv`: the script's output.
+* `coloc\_results.tsv`: the script's output.
 
 ## Run
 
-Set the R working directory to this folder, then `source("coloc\\\\\\\_gba1\\\\\\\_pd.R")`. The script prints the shared-variant count (1,630 for both eQTLs
-with a 1 Mb GWAS export) and writes `coloc\\\\\\\_results.tsv`.
+Set the R working directory to this folder, then `source("coloc\_gba1\_pd.R")`. The script prints the shared-variant count (1,630 for both eQTLs
+with a 1 Mb GWAS export) and writes `coloc\_results.tsv`.
 
 ## Methods
 
