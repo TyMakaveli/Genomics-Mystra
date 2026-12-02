@@ -11,7 +11,7 @@ or cerebellar hemisphere (eQTL26549, N = 276)?
 ## Files
 
 * `coloc_gba1_pd.R`: the analysis (R, `coloc` and `data.table` packages).
-* The three Mystra Conditional Analysis downloads, in this folder: `63064-conditioning-rounds-results.tsv`, `20017762800026555-conditioning-rounds-results.tsv`, `20017762800026549-conditioning-rounds-results.tsv`.
+* The three Mystra Conditional Analysis downloads were not included in this as only the trial licence is used. the TSVs can be recreated using the methods described: `63064-conditioning-rounds-results.tsv`, `20017762800026555-conditioning-rounds-results.tsv`, `20017762800026549-conditioning-rounds-results.tsv`.
 * `coloc_results.tsv`: the script's output.
 
 ## Run
