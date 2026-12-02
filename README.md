@@ -4,7 +4,7 @@ Single-locus methods demonstration using Mystra
 
 ## Question
 
-Does the Parkinson's disease (PD) association at *GBA1* (lead variant `1-155236376-C-T`, rs2230288, p.Glu365Lys, legacy name E326K;
+Does the Parkinson's disease (PD) association at *GBA1* (lead variant `1-155236376-C-T`, `rs2230288`, `p.Glu365Lys`, `legacy name E326K`;
 -log10 p about 9.5 in GWAS63064) share a causal variant with a *GBA1* eQTL in GTEx nucleus accumbens (eQTL26555, N = 284)
 or cerebellar hemisphere (eQTL26549, N = 276)?
 
